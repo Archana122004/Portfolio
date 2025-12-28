@@ -1,0 +1,67 @@
+h2{
+    border: 2px solid red ;
+    width: 180px;
+    border-style:dotted;
+    border-radius:20px;
+    border-width:4px;
+    justify-content: center;
+    display: flex;
+    background-color: antiquewhite;
+    
+    
+}
+pre
+{
+    border:1px inset black;
+    width:50%;
+    border-radius:6px;
+    display:flex;
+    justify-content:left;
+    border-width:3px;
+    box-shadow:1px;
+    padding:10px 20px 20px 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    font-style: italic;
+}
+form{
+     color:antiquewhite;
+    border:20px solid black;
+    border-radius: 10px;
+    border-width: 3px;
+    padding:5px 10px 20px 10px;
+    background-color: bisque;
+    width: 280px;
+    height:280px;
+    display:center;
+    justify-content: center;
+    align-items: center;
+    max-width: 250px;
+    cursor:pointer;
+    background-image: url(images/cat.png);
+    
+    
+}
+
+a{
+    color: black;
+    padding: 20px;
+    text-overflow: ellipsis;
+}
+    
+.a{
+    color: brown;
+    font-size:x-large;
+    font-style: italic;
+}
+#a
+{
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.b
+{
+    color:cadetblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:large;
+}

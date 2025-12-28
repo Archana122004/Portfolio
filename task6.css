@@ -1,0 +1,38 @@
+body
+{
+
+ color:black+;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font-style:italic;
+ font-size:15px; 
+ background-image:url("sky.png");
+ background-repeat:no-repeat;
+ background-image:100%;
+ background-position:center;
+ letter-spacing:normal;
+ text-align: center;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ background-color: antiquewhite;
+ width: 100%;
+ b
+}
+button
+{
+    color:brown;
+    background-color:darkkhaki;
+
+}
+h1
+{
+    color:black;
+    font-size:30px;
+    font-style:italic;
+    text-align:center;
+}
+
+
+h3{
+    text-align:left;
+}
